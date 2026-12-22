@@ -1,0 +1,67 @@
+*{margin:0;padding:0;}
+/*-----------------logo-----------*/
+#header{width: 100%;height: 140px;background-color:#3b575a;}
+#logo{height: 8%;width: 400px;float:left;margin-top: 2%;}
+#logo h1{width: 220px;height: 100px;margin-left:20%;-webkit-animation:logo alternate infinite 3s;
+    animation: logo alternate infinite 3s;color:hsl(252, 44%, 13%);}
+#logo h1:hover{-webkit-transition: all 0.3s;transition:all 0.3s;margin-left:15px;
+    padding: center;padding-left: 15px;padding-right: 5px;}
+
+@-webkit-keyframes logo{
+0%{-webkit-transform: rotate(0deg)rotate(0deg);}
+50%{-webkit-transform: rotate(-8deg)rotate(-8deg);}
+}
+@keyframes logo{
+0%{-webkit-transform: rotate(0deg)rotate(0deg);}
+50%{-webkit-transform: rotate(-8deg)rotate(-8deg);}}
+/*-----------------link-----------*/
+#search{float:right;margin-top:-5%;margin-right: 2%;}
+#search input{height:41px;width: 200px;font-size:18px;outline: none;}
+#search_btn{background:#48aad1;height:45px;width:80px;border-radius:7px;}
+/*-----------------navbar-----------*/
+#navbar{width:100%;background:hsl(252, 44%, 13%);height:45px;}
+#navbar ul{list-style-type:none;}
+#navbar ul li{height:45px; float:left;width:13%;text-align:center;line-height:45px;}
+#navbar ul li a{text-decoration:none;color:white;font-size: 22px;display:block;}
+#navbar ul li:hover{background:white;border-top:3px solid #00adef;}
+#navbar ul li:hover a{color:black;}
+#navbar li ul{display:none;}
+#navbar li:hover ul{background:white;display:block; width:158px;position:absolute;}
+#navbar li ul li{width: 100%;height:40px;margin-bottom:1%;background:#d41a7a;box-shadow:5px 5px 5px ;}
+#navbar li:hover ul a{color:white;}
+#navbar ul li a:hover{color:black;}
+/*-----------------bodyleft-----------*/
+#bodyleft{margin-top: 10px; float: left; width: 100%; padding: 1%; background:#3b575a;box-sizing: border-box;} 
+#bodyleft h2{ text-shadow: 5px 5px 5px; background:#464943; height: 40px; color:white;
+text-align: center;height: 30px; border-radius: 3px;}
+#bodyleft ul{ list-style-type: none;}
+#bodyleft img { width: 100%; height: 330px;}
+#bodyleft ul li{ margin: 0.5%; padding: 1%; border: 2px solid white;float: left; width: 24%;height: 320px;
+    box-sizing:border-box; transition: transform 0.25s ease, box-shadow 0.25s ease;}
+#bodyleft ul li a img{width: 100%; height: 222px;}
+#bodyleft h3{background:#161330;color: white;height: 40px;border-radius: 3px;padding-right:5%;font-size:24px;}
+#bodyleft ul li:hover {border-radius: 3px; border: 3px solid #4b6669; transform: translateY(-5px);}
+#pro_btn{color: black; width: 49%; height: 28px; background: white;border-radius: 3px;font-size: 16px;text-align:center;}
+#pro_btn:hover{ color: white; background:#838473; }
+
+
+
+
+
+
+
+
+
+
+
+/*---------goriny rangy----()--------*/
+/*.salad,.stew,.drink,.sweet{ background-color:  #32575d  ;}  
+  
+
+
+
+
+
+
+
+
